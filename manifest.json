@@ -1,0 +1,11 @@
+{
+    "Name": "Scarecrow Collector",
+    "Author": "juliobguedea",
+    "Version": "0.0.1",
+    "Description": "Makes scarecrows automatically harvest crops and forage within their protection radius. Right-click to open like a chest and retrieve items. Includes recipes to upgrade rarecrows to deluxe scarecrows.",
+    "UniqueID": "juliobguedea.ScarecrowCollector",
+    "EntryDll": "ScarecrowCollector.dll",
+    "MinimumApiVersion": "4.0.0",
+    "UpdateKeys": []
+}
+
